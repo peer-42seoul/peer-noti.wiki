@@ -1,9 +1,10 @@
 > Django 개발을 위해 가상환경 설치하기
 
 - 파이썬 3.3 이상 설치 필요
+- 가상환경 Django version 4.0.3
 - mac OS 기준
 
-## 설치 방법
+## 파이썬 가상환경 설치
 
 - 의존성 충돌 없이 개발을 하기 위해 가상환경을 이용
 - 가상환경은 각자 구축하고 git에는 올리지 않음
@@ -47,6 +48,24 @@
             
     - 상대방이 내가 설치한 패키지를 따라 설치하기
         - `pip install -r requirements.txt`
+
+## Django 설치 확인
+- 가상환경 실행 후 확인
+```bash
+>>> python -m django --version
+```
+- 장고가 설치되어있지 않다면 가상환경 실행 후 아래 명령어 실행
+    
+    ```bash
+    >>> pip install django==4.0.3
+    ```
+
+## Django 개발 서버(로컬 서버) 구동
+아래 코드를 터미널에서 실행 후 url 접속
+
+```bash
+>>> python3 manage.py runserver
+```
 
 
 출처 
