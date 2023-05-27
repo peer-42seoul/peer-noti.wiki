@@ -61,6 +61,7 @@
     ```
 
 ## Django 개발 서버(로컬 서버) 구동
+(보안) peer-noti/config/my_settings.py 파일 추가 후
 아래 코드를 터미널에서 실행 후 url 접속
 
 ```bash
